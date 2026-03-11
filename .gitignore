@@ -1,0 +1,9 @@
+test_images.npy
+train_images.npy
+validation_images.npy
+
+
+.ipynb_checkpoints/
+test/
+train/
+validation/
